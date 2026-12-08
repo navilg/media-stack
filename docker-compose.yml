@@ -62,7 +62,7 @@ services:
   qbittorrent:
     profiles: ["vpn", "no-vpn"]
     container_name: qbittorrent
-    image: linuxserver/qbittorrent:5.2.4
+    image: linuxserver/qbittorrent:5.3.1
 
     # Unomment below if vpn is enabled
     # depends_on:               # Uncomment this line if vpn is enabled
@@ -95,7 +95,7 @@ services:
   radarr:
     profiles: ["vpn", "no-vpn"]
     container_name: radarr
-    image: linuxserver/radarr:6.4.4
+    image: linuxserver/radarr:7.0.3
     networks:
       - mynetwork   # Comment this line if VPN is enabled
     ## Uncomment below lines if VPN is enabled
@@ -135,7 +135,7 @@ services:
   prowlarr:
     profiles: ["vpn", "no-vpn"]
     container_name: prowlarr
-    image: linuxserver/prowlarr:2.6.5
+    image: linuxserver/prowlarr:3.1.0
 
     # Uncomment below if vpn is enabled
     # depends_on:               # Uncomment this line if vpn is enabled
@@ -176,7 +176,7 @@ services:
 
   seerr:
     profiles: ["vpn", "no-vpn"]
-    image: ghcr.io/seerr-team/seerr:v3.5.0
+    image: ghcr.io/seerr-team/seerr:v3.5.2
     container_name: seerr
     networks:
       - mynetwork
@@ -193,7 +193,7 @@ services:
 
   jellyfin:
     profiles: ["vpn", "no-vpn"]
-    image: linuxserver/jellyfin:version-12.1ubu2604
+    image: linuxserver/jellyfin:version-12.4ubu2604
     container_name: jellyfin
     networks:
       - mynetwork
